@@ -13,7 +13,6 @@ public class ArrayListClass {
 //		is that the size of an array cannot be modified (if you want to add or remove elements to/from an array, 
 //		you have to create a new one). While elements can be added and removed from an ArrayList whenever you want.
 		
-		
 //		Collection<String> cars2 = new ArrayList<String>();   // We can declare like this 
 //		List<String> cars1 = new ArrayList<String>();		// We can declare like this 
 		ArrayList<String> cars = new ArrayList<String>();
